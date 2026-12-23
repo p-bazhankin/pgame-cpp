@@ -10,6 +10,9 @@ if (POLICY CMP0141)
 endif()
 
 project ("pgame-cpp")
+set(BUILD_SHARED_LIBS 1)
+add_subdirectory ("external/raylib")
 
 # Включите подпроекты.
 add_subdirectory ("pgame")
+install(TARGETS pgame raylib RUNTIME DESTINATION "out/bin")
