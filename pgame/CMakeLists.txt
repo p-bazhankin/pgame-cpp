@@ -3,7 +3,16 @@
 #
 
 # Добавьте источник в исполняемый файл этого проекта.
-add_executable (pgame "pgame.cpp" )
+
+add_executable (pgame 
+	"page/engine/Entity.cpp" "page/engine/Entity.h" 
+	"page/engine/GameObject.cpp" "page/engine/GameObject.h" 
+	"page/engine/physics/Collider.cpp" "page/engine/physics/Collider.h" 
+	"page/engine/PhysObject.cpp" "page/engine/PhysObject.h"
+	"page/engine/ObjectManager.h" "page/engine/ObjectManager.cpp"
+	"page/input.cpp" "page/input.h" 
+	"pgame.cpp"
+ )
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET pgame PROPERTY CXX_STANDARD 20)
