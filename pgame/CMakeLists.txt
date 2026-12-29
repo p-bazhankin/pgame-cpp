@@ -9,10 +9,13 @@ add_executable (pgame
 	"page/engine/GameObject.cpp" "page/engine/GameObject.h" 
 	"page/engine/physics/Collider.cpp" "page/engine/physics/Collider.h" 
 	"page/engine/PhysObject.cpp" "page/engine/PhysObject.h"
-	"page/engine/ObjectManager.h" "page/engine/ObjectManager.cpp"
+	"page/engine/ObjectManager.cpp" "page/engine/ObjectManager.h"
 	"page/input.cpp" "page/input.h" 
-	"pgame.cpp"
- )
+	"io/Stream.h"
+	"io/MemStream.h" "io/MemStream.cpp"
+    "TypeDef.h" 
+	"PGame.cpp"
+)
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET pgame PROPERTY CXX_STANDARD 20)

@@ -14,7 +14,7 @@ enum MoveInput : uint8_t {
 	RIGHT = 0b1000,
 };
 
-int main()
+int main() 
 {
 	InitWindow(640, 480, "PGame");
 	uint8_t move = STILL;
